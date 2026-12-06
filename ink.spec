@@ -26,7 +26,7 @@ printer port is not occupied by HPOJ.
 
 %prep
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
 %build
 %configure2_5x
